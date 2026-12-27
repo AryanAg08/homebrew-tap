@@ -5,6 +5,7 @@ Homebrew formulae.
 ```bash
 brew install AryanAg08/tap/pulse
 brew install AryanAg08/tap/crew
+brew install AryanAg08/tap/dayline
 ```
 
 ## pulse
@@ -34,4 +35,17 @@ After installing (needs [Claude Code](https://claude.com/claude-code) on your PA
 
 ```bash
 crew
+```
+
+## dayline
+
+Goals and a daily todo list for your terminal, with festival and season themes
+and optional AI that files each task under the goal it serves.
+
+Source: https://github.com/AryanAg08/dayline
+
+After installing:
+
+```bash
+dayline
 ```
